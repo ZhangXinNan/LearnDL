@@ -26,3 +26,11 @@ python -m steps.step51   # MNIST: downloads data on first run; CPU training may 
 ```
 
 Learning notes: [Steps](docs/BuildingDeepLearningFramwork/steps.md) · [v0.1](docs/v0.1.md) · [v0.2](docs/v0.2.md) · [v0.6 review](docs/v0.6-review.md) · [Development plan](docs/development-plan.md).
+
+
+# 教程
+## 1. 《深度学习之模型优化：核心算法与案例实践》
+- 目录：ModelOptimization/
+
+
+
