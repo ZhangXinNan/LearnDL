@@ -29,18 +29,35 @@ Learning notes: [Steps](docs/BuildingDeepLearningFramwork/steps.md) · [v0.1](do
 
 
 # 教程
-## 1. 《深度学习之模型优化：核心算法与案例实践》
+## 1. 《深度学习之模型优化：核心算法与案例实践》言有三
 - 目录：ModelOptimization/
 
-## 2. 《深度学习Pytorch物体检测实战》
-- 目录：Detection-PyTorch-Notebook
 
-## 3. 《深度学习与计算机视觉：算法原理、框架应用与代码实现》
-- 目录：dlcv_for_beginners 代码过时，暂时不添加
-
-## 4. 《深度学习之图像识别：核心技术与案例实战》
+## 2. 《深度学习之图像识别：核心技术与案例实战》言有三
 暂时不添加
 
+
+
+## 3. 《深度学习Pytorch物体检测实战》
+- 源代码：https://github.com/dongdonghy/Detection-PyTorch-Notebook
+- 目录：Detection-PyTorch-Notebook
+
+## 4. 《深度学习与计算机视觉：算法原理、框架应用与代码实现》
+- 源代码：https://github.com/yeyun111/dlcv_for_beginners
+- 目录：dlcv_for_beginners 代码过时，暂时不添加
+
+
+
+## 5. 《深度学习入门2 自制框架》	[日] 斋藤康毅	郑明智
+- 源代码：https://github.com/oreilly-japan/deep-learning-from-scratch-3
+- 目录：
+  - dezero
+  - steps
+  - tests
+
+## 6. 《用Python实现深度学习框架》	张觉非、陈震
+- 源代码：https://github.com/zc911/MatrixSlow
+- 目录：MatrixSlow
 
 
 
