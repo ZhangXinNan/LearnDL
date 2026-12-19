@@ -32,5 +32,15 @@ Learning notes: [Steps](docs/BuildingDeepLearningFramwork/steps.md) · [v0.1](do
 ## 1. 《深度学习之模型优化：核心算法与案例实践》
 - 目录：ModelOptimization/
 
+## 2. 《深度学习Pytorch物体检测实战》
+- 目录：Detection-PyTorch-Notebook
+
+## 3. 《深度学习与计算机视觉：算法原理、框架应用与代码实现》
+- 目录：dlcv_for_beginners 代码过时，暂时不添加
+
+## 4. 《深度学习之图像识别：核心技术与案例实战》
+暂时不添加
+
+
 
 
